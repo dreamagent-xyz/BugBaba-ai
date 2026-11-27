@@ -70,7 +70,7 @@ BugBaba AI is a funny, savage, and genuinely useful AI-powered code review tool.
 ## Quick Start
 
 ```bash
-git clone https://github.com/vikrant-project/BugBaba-ai.git
+git clone https://github.com/dreamagent-xyz/BugBaba-ai.git
 cd BugBaba-ai
 
 # Backend
@@ -96,7 +96,7 @@ sudo apt install -y python3 python3-venv python3-pip nodejs npm nginx git curl
 sudo npm install -g pm2
 
 # 2. Clone
-cd ~ && git clone https://github.com/vikrant-project/BugBaba-ai.git bugbaba
+cd ~ && git clone https://github.com/dreamagent-xyz/BugBaba-ai.git bugbaba
 cd ~/bugbaba
 
 # 3. Backend
